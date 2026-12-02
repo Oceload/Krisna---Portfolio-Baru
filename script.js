@@ -61,7 +61,7 @@ const proyek = [
     detail: "Proyek pembuatan permainan Gunting, Batu, Kertas berbasis website yang memungkinkan pengguna bermain melawan komputer. Proyek ini dibuat untuk mempelajari HTML, CSS, dan JavaScript, sekaligus melatih logika pemrograman, penggunaan percabangan, serta pembuatan fitur interaktif dalam sebuah website.",
     gambar: "Images/RPS.png",
     tags: ["HTML", "CSS", "JavaScript Game"],
-    demoUrl: "https://username.github.io/gunting-batu-kertas/",
+    demoUrl: "https://oceload.github.io/Ekstra-AI---Krisna//",
     demoLabel: "Mainkan Demo Game"
   },
   {
@@ -71,7 +71,7 @@ const proyek = [
     detail: "Proyek pengembangan website berbasis kecerdasan buatan yang bertujuan untuk mempelajari penerapan teknologi AI dalam aplikasi web interaktif. Proyek ini menjadi sarana untuk memahami cara kerja model AI, mengintegrasikan teknologi machine learning, serta mengembangkan kemampuan pemrograman dan pemecahan masalah.",
     gambar: "Images/Expression.png",
     tags: ["Artificial Intelligence", "Machine Learning", "Web App"],
-    demoUrl: "https://username.github.io/ai-expression/",
+    demoUrl: "https://oceload.github.io/AI-Expresion-Oceload-/",
     demoLabel: "Coba Demo AI Expression"
   }
 ];
